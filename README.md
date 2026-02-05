@@ -1,4 +1,4 @@
-## Hi there 👋
+## Olá, Meu nome é Gustavo Lui, sou aluno de TI da Escola Professor Luiz Rosa, estou cursando Orientação a Objetos e Sistema Operacionais, gosto muito de futebol e torço para o Corinthians. 👋
 
 <!--
 **GustavoHLui/GustavoHLui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
